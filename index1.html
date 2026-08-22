@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Palak ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd6e7, #fff1f7);
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: #444;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: fade 0.7s ease;
+}
+
+.page.active {
+  display: flex;
+}
+
+.card {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255,255,255,0.94);
+  border-radius: 30px;
+  padding: 35px 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.emoji {
+  font-size: 70px;
+  margin-bottom: 10px;
+  animation: bounce 1.5s infinite;
+}
+
+.small-title {
+  letter-spacing: 4px;
+  color: #777;
+  font-size: 15px;
+}
+
+h1 {
+  color: #e83e78;
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #e83e78;
+  font-size: 30px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: #e83e78;
+  font-weight: bold;
+}
+
+button {
+  border: none;
+  background: #e83e78;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 8px 20px rgba(232,62,120,0.3);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.reason {
+  background: #fff0f6;
+  padding: 13px;
+  margin: 12px 0;
+  border-radius: 18px;
+  font-size: 17px;
+}
+
+.memory {
+  font-size: 55px;
+  margin: 10px;
+}
+
+.letter {
+  text-align: left;
+  background: #fff7fa;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.final {
+  font-size: 25px;
+  color: #e83e78;
+  font-weight: bold;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  font-size: 25px;
+  animation: floatUp 5s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%,100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+  <div class="card">
+    <div class="emoji">🎁</div>
+
+    <div class="small-title">A LITTLE SURPRISE FOR</div>
+
+    <h1>MY SPECIAL<br>PERSON ❤️</h1>
+
+    <p>
+      Something special is waiting for you...
+      ✨
+    </p>
+
+    <button onclick="nextPage()">
+      TAP TO OPEN ✨
+    </button>
+  </div>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+  <div class="card">
+
+    <div class="emoji">🎂</div>
+
+    <div class="small-title">HAPPY BIRTHDAY</div>
+
+    <h1>Cutie ❤️</h1>
+
+    <p>
+      Wishing the sweetest girl,
+      <span class="highlight">Palak</span>,
+      a very
+      <br>
+      <b>Happy Birthday! 🎉</b>
+    </p>
+
+    <p>
+      May your smile always stay this beautiful,
+      your heart always stay happy,
+      and every little wish of yours come true. ✨
+    </p>
+
+    <button onclick="nextPage()">
+      NEXT ❤️
+    </button>
+
+  </div>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+  <div class="card">
+
+    <div class="emoji">💕</div>
+
+    <h2>Why You're Special</h2>
+
+    <div class="reason">🌸 Your smile makes everything better.</div>
+    <div class="reason">✨ You have a beautiful heart.</div>
+    <div class="reason">🥰 You make ordinary moments special.</div>
+    <div class="reason">💖 You deserve all the happiness in the world.</div>
+    <div class="reason">🌷 You are simply one of a kind.</div>
+
+    <button onclick="nextPage()">
+      ONE MORE SURPRISE 🎁
+    </button>
+
+  </div>
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+  <div class="card">
+
+    <div class="emoji">📸</div>
+
+    <h2>Some Little Memories ✨</h2>
+
+    <div class="memory">🌸</div>
+    <div class="memory">🥰</div>
+    <div class="memory">❤️</div>
+    <div class="memory">✨</div>
+
+    <p>
+      Some moments may be small,
+      but the memories they create
+      can stay forever. 💕
+    </p>
+
+    <p>
+      And today is another beautiful
+      memory worth celebrating. 🎂
+    </p>
+
+    <button onclick="nextPage()">
+      READ MY MESSAGE 💌
+    </button>
+
+  </div>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+  <div class="card">
+
+    <div class="emoji">💌</div>
+
+    <h2>For You, Palak ❤️</h2>
+
+    <div class="letter">
+
+      <p>
+        Dear <b>Cutie</b>,
+      </p>
+
+      <p>
+        Today is your special day, and I just want
+        to wish you a life full of happiness,
+        beautiful moments and countless reasons
+        to smile. 🥰
+      </p>
+
+      <p>
+        Keep smiling, keep shining and always
+        stay the amazing person you are. ✨
+      </p>
+
+      <p>
+        May all your dreams come true and may
+        this new year of your life bring you
+        everything your heart wishes for. ❤️
+      </p>
+
+      <p>
+        Once again...
+      </p>
+
+      <p class="final">
+        HAPPY BIRTHDAY PALAK! 🎂❤️
+      </p>
+
+      <p>
+        Stay Happy, Cutie 🥰
+      </p>
+
+    </div>
+
+    <button onclick="createHearts()">
+      ONE LAST SURPRISE ❤️
+    </button>
+
+  </div>
+</section>
+
+
+<script>
+
+let currentPage = 1;
+
+function nextPage() {
+
+  document.getElementById("page" + currentPage)
+    .classList.remove("active");
+
+  currentPage++;
+
+  if (currentPage > 5) {
+    currentPage = 5;
+  }
+
+  document.getElementById("page" + currentPage)
+    .classList.add("active");
+
+  createHearts();
+}
+
+function createHearts() {
+
+  for (let i = 0; i < 15; i++) {
+
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const hearts = ["❤️","💕","💖","💗","💓","✨"];
+
+    heart.innerHTML =
+      hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left =
+      Math.random() * 100 + "vw";
+
+    heart.style.animationDuration =
+      (3 + Math.random() * 3) + "s";
+
+    heart.style.fontSize =
+      (18 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 6000);
+  }
+}
+
+</script>
+
+</body>
+</html>
